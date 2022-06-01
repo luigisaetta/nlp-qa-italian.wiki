@@ -16,7 +16,7 @@ As you can see from the metrics I have achieved (comparable if not better than t
 
 F1 score is appropriate when we care **equally** about precision and recall.
 In the case of Q&A it is computed considering the number of shared words between the prediction and the ground truth (the answer in the dataset).
-"precision is the ratio of the number of shared words to the total number of words in the prediction, and recall is the ratio of the number of shared words to the total number of words in the ground truth." (see: https://qa.fastforwardlabs.com/no%20answer/null%20threshold/bert/distilbert/exact%20match/f1/robust%20predictions/2020/06/09/Evaluating_BERT_on_SQuAD.html#Metrics-for-QA)
+"precision is the ratio of the number of shared words to the total number of words in the prediction, and recall is the ratio of the number of shared words to the total number of words in the ground truth." [see also]( https://qa.fastforwardlabs.com/no%20answer/null%20threshold/bert/distilbert/exact%20match/f1/robust%20predictions/2020/06/09/Evaluating_BERT_on_SQuAD.html#Metrics-for-QA)
 
 
 
